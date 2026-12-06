@@ -1,0 +1,101 @@
+Order_ID,Order_Date,Product,Region,Sales_Rep,Customer_Segment,Quantity,Unit_Price,Discount,Revenue
+9001,2026-02-05,Headphones,USA,Brian,Consumer,2,150,0.0,300.0
+9002,2026-01-12,Headphones,Australia,Alice,Consumer,2,150,0.2,240.0
+9003,2026-03-06,Laptop,Canada,Edward,Consumer,4,1200,0.05,4560.0
+9004,2026-01-29,Headphones,Australia,Edward,Corporate,9,150,0.15,1147.5
+9005,2026-02-13,Laptop,UK,Brian,Consumer,3,1200,0.15,3060.0
+9006,2026-02-18,Keyboard,Canada,Charles,Corporate,2,80,0.0,160.0
+9007,2026-02-28,Tablet,Canada,Diana,Consumer,5,600,0.0,3000.0
+9008,2026-02-16,Tablet,USA,Alice,Consumer,5,600,0.2,2400.0
+9009,2026-01-11,Headphones,USA,Alice,Corporate,4,150,0.1,540.0
+9010,2026-01-21,Keyboard,UK,Charles,Consumer,8,80,0.1,576.0
+9011,2026-03-19,Headphones,USA,Edward,Small Business,5,150,0.0,750.0
+9012,2026-02-18,Monitor,UK,Edward,Consumer,3,450,0.15,1147.5
+9013,2026-01-30,Headphones,Canada,Charles,Corporate,6,150,0.0,900.0
+9014,2026-03-14,Keyboard,UK,Brian,Small Business,2,80,0.05,152.0
+9015,2026-01-19,Mouse,UK,Brian,Consumer,7,35,0.15,208.25
+9016,2026-02-03,Headphones,Australia,Edward,Corporate,9,150,0.2,1080.0
+9017,2026-03-07,Keyboard,Australia,Alice,Consumer,4,80,0.05,304.0
+9018,2026-03-29,Laptop,Australia,Edward,Consumer,3,1200,0.05,3420.0
+9019,2026-03-01,Mouse,UK,Edward,Consumer,7,35,0.2,196.0
+9020,2026-02-04,Headphones,UK,Alice,Corporate,2,150,0.2,240.0
+9021,2026-01-01,Mouse,UK,Edward,Consumer,3,35,0.15,89.25
+9022,2026-03-23,Tablet,USA,Brian,Corporate,2,600,0.1,1080.0
+9023,2026-01-01,Monitor,UK,Diana,Consumer,9,450,0.2,3240.0
+9024,2026-01-31,Laptop,Canada,Brian,Small Business,6,1200,0.1,6480.0
+9025,2026-01-09,Laptop,USA,Brian,Small Business,2,1200,0.15,2040.0
+9026,2026-02-03,Mouse,Australia,Brian,Small Business,9,35,0.05,299.25
+9027,2026-02-21,Headphones,UK,Diana,Small Business,4,150,0.1,540.0
+9028,2026-01-29,Mouse,Canada,Charles,Consumer,2,35,0.05,66.5
+9029,2026-03-17,Tablet,USA,Alice,Consumer,9,600,0.05,5130.0
+9030,2026-01-09,Headphones,Canada,Charles,Consumer,1,150,0.05,142.5
+9031,2026-03-27,Tablet,Australia,Brian,Small Business,4,600,0.1,2160.0
+9032,2026-03-02,Monitor,USA,Diana,Corporate,10,450,0.2,3600.0
+9033,2026-03-26,Monitor,Australia,Charles,Corporate,2,450,0.0,900.0
+9034,2026-03-28,Mouse,Canada,Alice,Corporate,8,35,0.0,280.0
+9035,2026-02-01,Headphones,USA,Brian,Small Business,6,150,0.0,900.0
+9036,2026-01-24,Mouse,UK,Diana,Consumer,3,35,0.15,89.25
+9037,2026-01-13,Laptop,Canada,Edward,Consumer,8,1200,0.2,7680.0
+9038,2026-02-22,Laptop,Australia,Diana,Consumer,4,1200,0.05,4560.0
+9039,2026-02-18,Mouse,Canada,Diana,Corporate,1,35,0.05,33.25
+9040,2026-03-31,Mouse,Australia,Brian,Consumer,5,35,0.15,148.75
+9041,2026-03-16,Keyboard,Canada,Charles,Consumer,4,80,0.0,320.0
+9042,2026-03-06,Laptop,USA,Alice,Small Business,10,1200,0.15,10200.0
+9043,2026-03-18,Laptop,Canada,Brian,Corporate,3,1200,0.0,3600.0
+9044,2026-03-16,Laptop,Canada,Edward,Consumer,10,1200,0.05,11400.0
+9045,2026-03-08,Mouse,UK,Charles,Consumer,10,35,0.2,280.0
+9046,2026-02-03,Headphones,Australia,Brian,Small Business,6,150,0.05,855.0
+9047,2026-02-10,Headphones,Canada,Alice,Corporate,5,150,0.15,637.5
+9048,2026-01-10,Tablet,USA,Edward,Corporate,10,600,0.0,6000.0
+9049,2026-02-01,Monitor,UK,Charles,Consumer,6,450,0.0,2700.0
+9050,2026-03-20,Mouse,Canada,Edward,Corporate,9,35,0.1,283.5
+9051,2026-02-03,Headphones,Canada,Alice,Small Business,2,150,0.05,285.0
+9052,2026-02-06,Tablet,USA,Charles,Consumer,3,600,0.1,1620.0
+9053,2026-03-04,Headphones,UK,Alice,Consumer,5,150,0.2,600.0
+9054,2026-01-06,Headphones,Canada,Charles,Consumer,7,150,0.1,945.0
+9055,2026-02-26,Headphones,Australia,Edward,Consumer,5,150,0.05,712.5
+9056,2026-03-11,Laptop,Canada,Charles,Small Business,2,1200,0.05,2280.0
+9057,2026-01-17,Tablet,Canada,Charles,Corporate,3,600,0.15,1530.0
+9058,2026-03-29,Laptop,USA,Alice,Corporate,6,1200,0.05,6840.0
+9059,2026-01-20,Tablet,USA,Brian,Consumer,7,600,0.2,3360.0
+9060,2026-02-12,Mouse,Australia,Brian,Corporate,1,35,0.05,33.25
+9061,2026-01-05,Monitor,Australia,Brian,Consumer,2,450,0.15,765.0
+9062,2026-01-30,Mouse,USA,Alice,Small Business,6,35,0.1,189.0
+9063,2026-02-05,Monitor,Canada,Charles,Corporate,7,450,0.1,2835.0
+9064,2026-03-28,Headphones,UK,Alice,Consumer,9,150,0.15,1147.5
+9065,2026-02-03,Keyboard,Canada,Alice,Small Business,3,80,0.2,192.0
+9066,2026-02-25,Mouse,Canada,Diana,Small Business,6,35,0.1,189.0
+9067,2026-02-25,Monitor,Canada,Edward,Small Business,5,450,0.0,2250.0
+9068,2026-02-25,Headphones,Canada,Charles,Small Business,4,150,0.1,540.0
+9069,2026-03-06,Keyboard,UK,Diana,Corporate,2,80,0.1,144.0
+9070,2026-01-17,Mouse,USA,Diana,Small Business,5,35,0.2,140.0
+9071,2026-03-14,Mouse,UK,Diana,Small Business,3,35,0.2,84.0
+9072,2026-01-27,Laptop,Australia,Edward,Small Business,5,1200,0.1,5400.0
+9073,2026-02-26,Headphones,Australia,Brian,Small Business,6,150,0.15,765.0
+9074,2026-02-06,Mouse,UK,Alice,Consumer,3,35,0.0,105.0
+9075,2026-01-26,Headphones,USA,Alice,Consumer,5,150,0.05,712.5
+9076,2026-01-10,Monitor,Australia,Diana,Small Business,8,450,0.2,2880.0
+9077,2026-03-05,Tablet,Australia,Brian,Consumer,4,600,0.15,2040.0
+9078,2026-02-24,Headphones,USA,Brian,Small Business,1,150,0.0,150.0
+9079,2026-03-13,Tablet,USA,Alice,Corporate,8,600,0.0,4800.0
+9080,2026-03-13,Monitor,UK,Diana,Small Business,8,450,0.2,2880.0
+9081,2026-03-12,Headphones,Australia,Brian,Small Business,9,150,0.15,1147.5
+9082,2026-02-01,Mouse,UK,Edward,Corporate,8,35,0.1,252.0
+9083,2026-02-26,Headphones,Canada,Charles,Consumer,4,150,0.1,540.0
+9084,2026-03-11,Keyboard,Canada,Brian,Consumer,6,80,0.1,432.0
+9085,2026-01-28,Monitor,Canada,Diana,Corporate,7,450,0.05,2992.5
+9086,2026-02-23,Keyboard,Canada,Brian,Corporate,9,80,0.15,612.0
+9087,2026-03-15,Mouse,Australia,Diana,Consumer,10,35,0.0,350.0
+9088,2026-02-23,Keyboard,USA,Diana,Consumer,5,80,0.15,340.0
+9089,2026-01-04,Keyboard,Australia,Charles,Small Business,7,80,0.15,476.0
+9090,2026-03-01,Headphones,USA,Edward,Small Business,7,150,0.05,997.5
+9091,2026-03-14,Laptop,Canada,Alice,Small Business,7,1200,0.2,6720.0
+9092,2026-01-24,Mouse,Canada,Charles,Corporate,3,35,0.15,89.25
+9093,2026-02-11,Keyboard,UK,Diana,Corporate,4,80,0.15,272.0
+9094,2026-03-02,Mouse,Canada,Edward,Consumer,5,35,0.0,175.0
+9095,2026-03-25,Keyboard,Canada,Alice,Consumer,4,80,0.0,320.0
+9096,2026-01-20,Monitor,USA,Brian,Corporate,1,450,0.2,360.0
+9097,2026-01-28,Headphones,Australia,Charles,Corporate,2,150,0.2,240.0
+9098,2026-01-15,Monitor,USA,Charles,Consumer,10,450,0.2,3600.0
+9099,2026-03-15,Tablet,Australia,Diana,Small Business,1,600,0.1,540.0
+9100,2026-03-30,Monitor,USA,Alice,Small Business,2,450,0.2,720.0
