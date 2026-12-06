@@ -1,0 +1,6 @@
+Order_ID,Product,Quantity,Price,Region,Validation_Status,Validation_Issues
+1003,Keyboard,-1,45,Canada,Invalid,Quantity must be greater than zero
+1004,Monitor,1,-200,UK,Invalid,Price must be greater than zero
+1005,Desk,0,150,Canada,Invalid,Quantity must be greater than zero
+1007,Chair,two,80,USA,Invalid,Quantity is not numeric
+1008,Lamp,4,0,UK,Invalid,Price must be greater than zero

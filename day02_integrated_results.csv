@@ -1,0 +1,6 @@
+Order_ID,Product,Quantity,Price,Region,Product_Check,Quantity_Check,Price_Check,Final_Status
+2001,Laptop,2,900,Canada,Valid,Valid,Valid,Valid
+2002,,3,25,USA,Needs Review: missing product,Valid,Valid,Needs Review
+2003,Mouse,-1,30,Canada,Valid,Invalid: quantity must be positive,Valid,Invalid
+2004,Keyboard,two,45,UK,Valid,Invalid: quantity must be numeric,Valid,Invalid
+2005,Monitor,1,-200,Canada,Valid,Valid,Invalid: price must be positive,Invalid

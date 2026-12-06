@@ -1,0 +1,8 @@
+Order_ID,Product,Quantity,Price,Region
+1001,Laptop,2.0,900,Canada
+1002,Mouse,5.0,25,USA
+1003,Keyboard,,45,Canada
+1004,Monitor,1.0,200,UK
+1004,Monitor,1.0,200,UK
+1005,Laptop,3.0,900,USA
+1006,,4.0,30,Canada

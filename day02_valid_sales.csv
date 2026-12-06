@@ -1,0 +1,3 @@
+Order_ID,Product,Quantity,Price,Region,Validation_Status,Validation_Issues
+1001,Laptop,2,900,Canada,Valid,
+1002,Mouse,5,25,USA,Valid,

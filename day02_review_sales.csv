@@ -1,0 +1,3 @@
+Order_ID,Product,Quantity,Price,Region,Validation_Status,Validation_Issues
+1006,,3,30,Canada,Needs Review,Missing product
+1009,Table,2,120,,Needs Review,Missing region

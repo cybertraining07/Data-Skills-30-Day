@@ -1,0 +1,10 @@
+Order_ID,Product,Quantity,Price,Region,Validation_Status,Validation_Issues
+1001,Laptop,2,900,Canada,Valid,
+1002,Mouse,5,25,USA,Valid,
+1003,Keyboard,-1,45,Canada,Invalid,Quantity must be greater than zero
+1004,Monitor,1,-200,UK,Invalid,Price must be greater than zero
+1005,Desk,0,150,Canada,Invalid,Quantity must be greater than zero
+1006,,3,30,Canada,Needs Review,Missing product
+1007,Chair,two,80,USA,Invalid,Quantity is not numeric
+1008,Lamp,4,0,UK,Invalid,Price must be greater than zero
+1009,Table,2,120,,Needs Review,Missing region

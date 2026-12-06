@@ -1,0 +1,9 @@
+Metric,Result
+Original row count,7
+Original column count,5
+Missing product values,1
+Missing quantity values,1
+Duplicate rows detected,1
+Clean records retained,4
+Records requiring review,2
+Clean dataset missing values,0
