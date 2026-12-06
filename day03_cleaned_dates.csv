@@ -1,0 +1,7 @@
+Order_ID,Order_Date,Clean_Date,Validation_Status
+3001,2026-01-15,2026-01-15,Valid
+3002,15/01/2026,2026-01-15,Valid
+3003,"January 16, 2026",2026-01-16,Valid
+3004,2026/01/20,2026-01-20,Valid
+3005,invalid-date,,Needs Review
+3006,25/01/2026,2026-01-25,Valid

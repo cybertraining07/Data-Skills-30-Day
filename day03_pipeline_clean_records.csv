@@ -1,0 +1,3 @@
+Order_ID,Customer,City,Order_Date,Quantity,Price,Sales_Amount,Clean_Date,Duplicate_Order_ID,Invalid_Quantity,Invalid_Price,Sales_Mismatch,Sales_Outlier,Needs_Review,Final_Status
+6002,Mary Johnson,Toronto,02/02/2026,3,25,75,2026-02-02,False,False,False,False,False,False,Valid
+6007,Robert King,Windsor,2026-02-07,1,120,120,2026-02-07,False,False,False,False,False,False,Valid

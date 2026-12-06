@@ -1,0 +1,9 @@
+Order_ID,Customer,City,Order_Date,Quantity,Price,Sales_Amount,Clean_Date,Duplicate_Order_ID,Invalid_Quantity,Invalid_Price,Sales_Mismatch,Sales_Outlier,Needs_Review,Final_Status
+6001,John Smith,Windsor,2026-02-01,2,900,1800,2026-02-01,False,False,False,False,True,True,Needs Review
+6002,Mary Johnson,Toronto,02/02/2026,3,25,75,2026-02-02,False,False,False,False,False,False,Valid
+6003,Peter Brown,London,"February 3, 2026",1,80,80,2026-02-03,True,False,False,False,False,True,Needs Review
+6003,Peter Brown,London,"February 3, 2026",1,80,80,2026-02-03,True,False,False,False,False,True,Needs Review
+6004,Sarah White,Windsor,2026/02/04,-1,450,-450,2026-02-04,False,True,False,False,False,True,Needs Review
+6005,David Green,Toronto,invalid-date,4,30,120,,False,False,False,False,False,True,Needs Review
+6006,Jane Wilson,London,2026-02-06,2,150,3000,2026-02-06,False,False,False,True,True,True,Needs Review
+6007,Robert King,Windsor,2026-02-07,1,120,120,2026-02-07,False,False,False,False,False,False,Valid
