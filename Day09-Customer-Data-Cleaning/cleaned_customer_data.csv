@@ -1,0 +1,25 @@
+Customer_ID,Name,Email,Phone,City,Province,Country,Age
+1001,John Smith,john.smith@gmail.com,4165550101,Toronto,Ontario,Canada,35.0
+1002,Mary Johnson,mary.johnson@yahoo.com,6475550102,Toronto,Ontario,Canada,29.0
+1003,David Brown,david.brown@gmail.com,9055550103,Ottawa,Ontario,Canada,42.0
+1004,Sarah Wilson,sarah.wilson@gmail.com,,Hamilton,Ontario,Canada,31.0
+1005,Michael Davis,michael.davis@gmail.com,5195550105,London,Ontario,Canada,38.0
+1007,Robert Anderson,robert.anderson@gmail.com,4165550107,Toronto,Ontario,Canada,45.0
+1008,Jessica Thomas,jessica.thomas@gmail.com,6475550108,Mississauga,Ontario,Canada,27.0
+1010,Olivia Martin,olivia.martin@gmail.com,4165550110,Toronto,Ontario,Canada,33.0
+1011,Daniel Lee,daniel.lee@gmail.com,5195550111,London,Ontario,Canada,40.0
+1012,Sophia White,sophia.white@gmail.com,4165550112,Toronto,Ontario,Canada,26.0
+1014,Isabella Clark,isabella.clark@gmail.com,4165550114,Toronto,Ontario,Canada,24.0
+1015,Benjamin Lewis,benjamin.lewis@gmail.com,9055550115,Markham,Ontario,Canada,37.0
+1016,Ava Walker,ava.walker@gmail.com,4165550116,Toronto,Ontario,Canada,30.0
+1017,Ethan Hall,ethan.hall@gmail.com,4165550117,Toronto,Ontario,Canada,34.0
+1018,Mia Allen,mia.allen@gmail.com,,Ottawa,Ontario,Canada,28.0
+1019,Alexander Young,alexander.young@gmail.com,4165550119,Toronto,Ontario,Canada,39.0
+1020,Charlotte King,charlotte.king@gmail.com,6475550120,Mississauga,Ontario,Canada,32.0
+1022,Lucas Wright,lucas.wright@gmail.com,9055550122,Brampton,Ontario,Canada,41.0
+1024,Henry Green,henry.green@gmail.com,5195550124,London,Ontario,Canada,36.0
+1025,Ella Baker,ella.baker@gmail.com,4165550125,Toronto,Ontario,Canada,25.0
+1026,Jack Adams,jack.adams@gmail.com,6475550126,Mississauga,Ontario,Canada,44.0
+1027,Grace Nelson,grace.nelson@gmail.com,4165550127,Toronto,Ontario,Canada,29.0
+1028,Samuel Carter,samuel.carter@gmail.com,9055550128,Brampton,Ontario,Canada,48.0
+1029,Chloe Mitchell,chloe.mitchell@gmail.com,4165550129,Toronto,Ontario,Canada,22.0

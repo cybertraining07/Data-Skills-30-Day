@@ -1,0 +1,5 @@
+Customer_ID,Name,Email,Phone,City,Province,Country,Age
+1013,James Harris,invalid-email,6475550113,Vaughan,Ontario,Canada,51.0
+1006,Emily Taylor,emily.taylor@gmail.com,4165550106,Toronto,Ontario,Canada,
+1009,William Moore,william.moore@gmail.com,9055550109,Brampton,Ontario,Canada,150.0
+1023,Amelia Scott,amelia.scott@gmail.com,4165550123,Toronto,Ontario,Canada,-5.0

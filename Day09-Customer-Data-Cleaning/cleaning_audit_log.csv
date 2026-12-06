@@ -1,0 +1,6 @@
+Action,Records_Affected,Details
+Text standardization,30,Trimmed spaces and standardized capitalization
+Phone normalization,2,Standardized 10-digit phone numbers; invalid or missing numbers set to null
+Duplicate removal,2,Removed repeated customer email addresses
+Email validation,1,Invalid email records moved to quarantine
+Age validation,3,Missing or out-of-range ages moved to quarantine
