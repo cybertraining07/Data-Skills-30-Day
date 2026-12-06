@@ -1,0 +1,9 @@
+Quality_Check,Result
+Total Records,31
+Total Columns,8
+Missing Customer Names,1
+Missing Quantities,1
+Exact Duplicate Rows,1
+Invalid Dates,1
+Invalid Quantities,2
+Sales Calculation Mismatches,0
