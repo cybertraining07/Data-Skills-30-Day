@@ -1,0 +1,14 @@
+,value
+total_revenue,4635984.8100000005
+average_daily_revenue,6350.664123287672
+median_daily_revenue,6013.495000000001
+minimum_daily_revenue,3187.96
+maximum_daily_revenue,16155.29
+total_orders,61832.0
+total_units_sold,95655.0
+average_daily_orders,84.7013698630137
+revenue_std,1782.755548590678
+weekend_average_revenue,7971.342788461538
+weekday_average_revenue,5704.876455938697
+campaign_average_revenue,11065.488
+non_campaign_average_revenue,6148.600242857143
