@@ -1,0 +1,20 @@
+feature,coefficient,absolute_importance,effect
+categorical__contract_Two year,-1.3467604678726528,1.3467604678726528,Lower churn prediction
+categorical__contract_Month-to-month,0.9804272670040776,0.9804272670040776,Higher churn prediction
+categorical__payment_method_Electronic check,0.3223356469234773,0.3223356469234773,Higher churn prediction
+categorical__payment_method_Credit card,-0.24139849557933044,0.24139849557933044,Lower churn prediction
+categorical__payment_method_Bank transfer,-0.23460615649257752,0.23460615649257752,Lower churn prediction
+categorical__dependents_Yes,-0.22517347354321954,0.22517347354321954,Lower churn prediction
+numeric__support_tickets,0.19911469274481905,0.19911469274481905,Higher churn prediction
+categorical__internet_service_No internet,-0.187342295292142,0.187342295292142,Lower churn prediction
+numeric__tenure_months,-0.18025048018635875,0.18025048018635875,Lower churn prediction
+categorical__internet_service_DSL,-0.17605356158963037,0.17605356158963037,Lower churn prediction
+categorical__paperless_billing_No,-0.16754632571149822,0.16754632571149822,Lower churn prediction
+categorical__contract_One year,0.15692007000070574,0.15692007000070574,Higher churn prediction
+categorical__internet_service_Fiber optic,0.15398272601389226,0.15398272601389226,Higher churn prediction
+numeric__monthly_charges,0.10685740823407916,0.10685740823407916,Higher churn prediction
+categorical__payment_method_Mailed check,-0.05574412571944941,0.05574412571944941,Lower churn prediction
+categorical__paperless_billing_Yes,-0.04186680515638934,0.04186680515638934,Lower churn prediction
+numeric__total_charges,0.029090711395201974,0.029090711395201974,Higher churn prediction
+categorical__dependents_No,0.015760342675331645,0.015760342675331645,Higher churn prediction
+numeric__age,-0.003162813521612024,0.003162813521612024,Lower churn prediction
