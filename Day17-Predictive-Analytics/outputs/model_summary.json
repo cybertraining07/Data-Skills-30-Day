@@ -1,0 +1,49 @@
+{
+    "project": "Day 17 - Retail Profit Prediction",
+    "target": "profit",
+    "best_model": "Gradient Boosting",
+    "records": 5000,
+    "training_records": 4000,
+    "testing_records": 1000,
+    "feature_count": 11,
+    "features": [
+        "region",
+        "customer_segment",
+        "category",
+        "product",
+        "units",
+        "unit_price",
+        "discount_pct",
+        "marketing_spend",
+        "order_month",
+        "order_quarter",
+        "order_weekday"
+    ],
+    "excluded_columns": [
+        "gross_revenue",
+        "net_revenue",
+        "cost",
+        "delivery_days",
+        "satisfaction_score",
+        "is_returned"
+    ],
+    "models_evaluated": [
+        "Gradient Boosting",
+        "Random Forest",
+        "Linear Regression",
+        "Dummy Baseline"
+    ],
+    "best_model_metrics": {
+        "MAE": 98.35667347300883,
+        "RMSE": 293.53038308755066,
+        "R2": 0.5467114338790492
+    },
+    "top_features": [
+        "units",
+        "unit_price",
+        "discount_pct",
+        "category",
+        "marketing_spend"
+    ],
+    "random_state": 42
+}
