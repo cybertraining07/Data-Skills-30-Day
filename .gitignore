@@ -1,7 +1,6 @@
 __pycache__/
 *.py[cod]
-.venv/
 .pytest_cache/
-
-# Excel temporary lock files
-~$*.xlsx
+.venv/
+venv/
+.env

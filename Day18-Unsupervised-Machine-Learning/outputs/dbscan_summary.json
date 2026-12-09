@@ -1,0 +1,11 @@
+{
+    "experiments": 12,
+    "valid_silhouette_experiments": 12,
+    "best_experiment": 3,
+    "best_eps": 2.0965,
+    "best_min_samples": 15,
+    "best_cluster_count": 44,
+    "best_noise_percentage": 13.38,
+    "best_silhouette_score": 0.3002140141526329,
+    "best_davies_bouldin_score": 1.3408184536138956
+}

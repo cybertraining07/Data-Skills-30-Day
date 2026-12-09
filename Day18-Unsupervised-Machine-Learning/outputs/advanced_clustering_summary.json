@@ -1,0 +1,21 @@
+{
+    "transactions": 5000,
+    "features": 18,
+    "dbscan_min_samples_diagnostic": 10,
+    "dbscan_k_distance_percentiles": {
+        "50": 1.7649621130883681,
+        "60": 1.8698849065530854,
+        "70": 2.008080117425915,
+        "75": 2.096494919097842,
+        "80": 2.206396599020366,
+        "85": 2.338975562096863,
+        "90": 2.5306685087368654,
+        "95": 2.8825330902198716,
+        "99": 4.177697847399282
+    },
+    "hierarchical_best_cluster_count": 8,
+    "hierarchical_silhouette": 0.15161874286540122,
+    "pca_pc1_explained_variance": 0.13039943143033583,
+    "pca_pc2_explained_variance": 0.10972688965169522,
+    "pca_total_explained_variance": 0.24012632108203105
+}

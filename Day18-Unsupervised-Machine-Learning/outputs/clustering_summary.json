@@ -1,0 +1,29 @@
+{
+    "project": "Day 18 Retail Transaction Clustering",
+    "dataset_rows": 5000,
+    "feature_count": 18,
+    "tested_cluster_counts": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+    ],
+    "selected_cluster_count": 4,
+    "silhouette_score": 0.17619727508543104,
+    "davies_bouldin_score": 2.131254443021798,
+    "random_state": 42,
+    "excluded_fields": [
+        "order_id",
+        "order_date",
+        "gross_revenue",
+        "net_revenue",
+        "cost",
+        "profit",
+        "delivery_days",
+        "satisfaction_score",
+        "is_returned"
+    ]
+}
