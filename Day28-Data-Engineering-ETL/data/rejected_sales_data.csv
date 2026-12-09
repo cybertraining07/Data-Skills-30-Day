@@ -1,0 +1,5 @@
+record_id,customer_id,product,category,quantity,unit_price,cost_per_unit,order_date,region,rejection_reason
+R031,C121,Webcam,Accessories,2,55.0,25,,Quebec,Invalid or incomplete data
+R032,C122,Monitor,Electronics,-2,180.0,110,2026-05-01,Ontario,Invalid or incomplete data
+R033,C123,Keyboard,Accessories,3,,20,2026-05-02,Alberta,Invalid or incomplete data
+R034,C124,Desk,Furniture,1,350.0,230,2026-05-03,,Invalid or incomplete data

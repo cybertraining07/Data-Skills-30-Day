@@ -1,0 +1,7 @@
+2026-12-08 20:06:30,488 - INFO - ETL pipeline started.
+2026-12-08 20:06:30,488 - INFO - Starting extraction.
+2026-12-08 20:06:30,493 - INFO - Extracted 41 records.
+2026-12-08 20:06:30,507 - INFO - Original records: 41
+2026-12-08 20:06:30,507 - INFO - Cleaned records: 36
+2026-12-08 20:06:30,507 - INFO - Rejected records: 4
+2026-12-08 20:06:30,572 - INFO - Data loaded into SQLite successfully.

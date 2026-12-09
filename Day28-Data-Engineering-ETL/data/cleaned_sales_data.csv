@@ -1,0 +1,37 @@
+record_id,customer_id,product,category,quantity,unit_price,cost_per_unit,order_date,region,revenue,profit
+R001,C101,Laptop,Electronics,2,850.0,620,2026-04-01,Ontario,1700.0,460.0
+R002,C102,Office Chair,Furniture,1,220.0,140,2026-04-02,Quebec,220.0,80.0
+R003,C103,Monitor,Electronics,3,180.0,110,2026-04-03,Ontario,540.0,210.0
+R004,C104,Desk,Furniture,2,350.0,230,2026-04-04,Alberta,700.0,240.0
+R005,C105,Keyboard,Accessories,5,45.0,20,2026-04-05,Ontario,225.0,125.0
+R006,C106,Mouse,Accessories,4,25.0,10,2026-04-06,British Columbia,100.0,60.0
+R007,C107,Printer,Electronics,1,275.0,190,2026-04-07,Quebec,275.0,85.0
+R008,C108,Bookshelf,Furniture,2,190.0,120,2026-04-08,Ontario,380.0,140.0
+R009,C109,Headphones,Accessories,3,75.0,35,2026-04-09,Alberta,225.0,120.0
+R010,C110,Tablet,Electronics,2,420.0,300,2026-04-10,Ontario,840.0,240.0
+R011,C111,Standing Desk,Furniture,1,480.0,310,2026-04-11,British Columbia,480.0,170.0
+R012,C112,Webcam,Accessories,6,55.0,25,2026-04-12,Quebec,330.0,180.0
+R013,C113,Laptop,Electronics,1,850.0,620,2026-04-13,Ontario,850.0,230.0
+R014,C114,Office Chair,Furniture,3,220.0,140,2026-04-14,Alberta,660.0,240.0
+R015,C115,Monitor,Electronics,2,180.0,110,2026-04-15,British Columbia,360.0,140.0
+R016,C116,Keyboard,Accessories,4,45.0,20,2026-04-16,Ontario,180.0,100.0
+R017,C117,Printer,Electronics,2,275.0,190,2026-04-17,Quebec,550.0,170.0
+R018,C118,Desk,Furniture,1,350.0,230,2026-04-18,Ontario,350.0,120.0
+R019,C119,Mouse,Accessories,8,25.0,10,2026-04-19,Alberta,200.0,120.0
+R020,C120,Tablet,Electronics,1,420.0,300,2026-04-20,British Columbia,420.0,120.0
+R021,C101,Laptop,Electronics,1,850.0,620,2026-04-21,Ontario,850.0,230.0
+R022,C102,Office Chair,Furniture,2,220.0,140,2026-04-22,Quebec,440.0,160.0
+R023,C103,Monitor,Electronics,2,180.0,110,2026-04-23,Ontario,360.0,140.0
+R024,C104,Desk,Furniture,1,350.0,230,2026-04-24,Alberta,350.0,120.0
+R025,C105,Keyboard,Accessories,3,45.0,20,2026-04-25,Ontario,135.0,75.0
+R026,C106,Mouse,Accessories,6,25.0,10,2026-04-26,British Columbia,150.0,90.0
+R027,C107,Printer,Electronics,1,275.0,190,2026-04-27,Quebec,275.0,85.0
+R028,C108,Bookshelf,Furniture,1,190.0,120,2026-04-28,Ontario,190.0,70.0
+R029,C109,Headphones,Accessories,4,75.0,35,2026-04-29,Alberta,300.0,160.0
+R030,C110,Tablet,Electronics,2,420.0,300,2026-04-30,Ontario,840.0,240.0
+R035,C125,Mouse,Accessories,4,25.0,10,2026-05-04,Ontario,100.0,60.0
+R036,C126,Laptop,Electronics,1,850.0,620,2026-05-05,Ontario,850.0,230.0
+R037,C127,Printer,Electronics,2,275.0,190,2026-05-06,Quebec,550.0,170.0
+R038,C128,Office Chair,Furniture,2,220.0,140,2026-05-07,Alberta,440.0,160.0
+R039,C129,Headphones,Accessories,3,75.0,35,2026-05-08,British Columbia,225.0,120.0
+R040,C130,Tablet,Electronics,1,420.0,300,2026-05-09,Ontario,420.0,120.0
