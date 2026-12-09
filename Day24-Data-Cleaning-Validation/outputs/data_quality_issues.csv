@@ -1,0 +1,9 @@
+row_index,customer_id,column,issue_type,value,message
+11,1011,age,missing_value,,age is missing
+4,1005,email,missing_value,,email is missing
+10,1002,record,duplicate_record,"{'customer_id': '1002', 'customer_name': 'Brian Smith', 'age': '35', 'email': 'brian@example.com', 'annual_income': '72000', 'signup_date': '2025-02-20', 'purchases': '8'}",Duplicate customer record
+3,1004,age,out_of_range,150,Age must be between 0 and 120
+5,1006,annual_income,negative_value,-12000,Annual income cannot be negative
+6,1007,purchases,negative_value,-3,Purchases cannot be negative
+7,1008,age,invalid_type,not_available,Age must be numeric
+8,1009,signup_date,invalid_date,invalid_date,Signup date is not a valid date
