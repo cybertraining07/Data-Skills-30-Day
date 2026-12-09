@@ -1,0 +1,8 @@
+fastapi==0.166.0
+uvicorn[standard]==0.56.0
+httpx==0.29.0
+scikit-learn==1.9.1
+pytest==9.2.0
+numpy
+pandas
+joblib
