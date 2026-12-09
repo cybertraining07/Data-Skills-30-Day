@@ -1,314 +1,136 @@
-\# Day 23 — Cloud Deployment of a Machine Learning API
 
+# Day 23 — Cloud Deployment of a Machine Learning API
 
+## Project Overview
 
-\## Project Overview
+This project deploys a trained Gradient Boosting Regressor model through a FastAPI application using Docker and Render.
 
+The API predicts retail net revenue from 12 input features and is publicly accessible through a cloud-hosted endpoint.
 
+## Deployment Platform
 
-This project prepares and verifies a Dockerized machine learning prediction API for cloud hosting using Render.
+- Cloud platform: Render
+- Deployment type: Docker Web Service
+- Runtime: Python 3.13
+- Framework: FastAPI
+- Server: Uvicorn
+- Containerization: Docker
+- GitHub branch: master
+- Deployment status: Successfully deployed and verified
 
+## Live Deployment
 
+- **Public API:** https://retail-revenue-api-day23.onrender.com
+- **Interactive API documentation:** https://retail-revenue-api-day23.onrender.com/docs
+- **Health endpoint:** https://retail-revenue-api-day23.onrender.com/health
 
-The application serves a trained Gradient Boosting Regressor through FastAPI. The Docker container supports dynamic port configuration through the `PORT` environment variable.
+## Machine Learning Model
 
+- Model: Gradient Boosting Regressor
+- Prediction target: `net_revenue`
+- Input features: 12
+- Training records: 4,000
+- Test records: 1,000
+- Test RMSE: 301.97
+- Test MAE: 123.84
+- Test R²: 0.9451
 
+## API Endpoints
 
-\## Technology Stack
-
-
-
-\- Python 3.13
-
-\- FastAPI
-
-\- Scikit-learn
-
-\- Docker
-
-\- Uvicorn
-
-\- Joblib
-
-\- Pytest
-
-\- Render
-
-
-
-\## Project Structure
-
-
-
-```text
-
-Day23-Cloud-Deployment/
-
-├── api/
-
-│   └── main.py
-
-├── models/
-
-│   └── best\_ensemble\_model.joblib
-
-├── tests/
-
-│   └── test\_api.py
-
-├── outputs/
-
-├── docs/
-
-├── .dockerignore
-
-├── Dockerfile
-
-├── day23\_main.py
-
-├── requirements.txt
-
-└── README.md
-
-```
-
-
-
-\## Machine Learning Model
-
-
-
-Model: Gradient Boosting Regressor
-
-
-
-Target: `net\_revenue`
-
-
-
-| Evaluation metric | Result |
-
-|---|---:|
-
-| Training records | 4,000 |
-
-| Test records | 1,000 |
-
-| Input features | 12 |
-
-| RMSE | 301.97 |
-
-| MAE | 123.84 |
-
-| R² | 0.9451 |
-
-
-
-\## Docker Configuration
-
-
-
-The Dockerfile:
-
-\- Uses Python 3.13 slim.
-
-\- Installs the application dependencies.
-
-\- Copies the FastAPI application and trained model.
-
-\- Runs the application as a non-root user.
-
-\- Reads the hosting platform's `PORT` variable.
-
-\- Defaults to port 8000 for local development.
-
-
-
-\## Build the Docker Image
-
-
-
-From the repository root:
-
-
-
-```powershell
-
-docker build -t retail-revenue-api:day23 .\\Day23-Cloud-Deployment
-
-```
-
-
-
-\## Run Locally with a Custom Port
-
-
-
-```powershell
-
-docker run -d --name retail-revenue-api-day23 -p 8080:8080 -e PORT=8080 retail-revenue-api:day23
-
-```
-
-
-
-\## API Endpoints
-
-
-
-| Method | Endpoint | Purpose |
-
+| Method | Endpoint | Description |
 |---|---|---|
+| GET | `/` | API welcome endpoint |
+| GET | `/health` | Health and model status |
+| GET | `/metadata` | Model metadata and evaluation metrics |
+| POST | `/predict` | Generate a revenue prediction |
+| GET | `/docs` | Interactive API documentation |
 
-| GET | `/` | API information |
+## Cloud Deployment Verification
 
-| GET | `/health` | Application health |
+The public Render deployment was tested successfully.
 
-| GET | `/metadata` | Model information |
+| Test | Result |
+|---|---|
+| Docker image build | Successful |
+| Application startup | Successful |
+| Public health endpoint | HTTP 200 |
+| Model loading | Successful |
+| API documentation | Accessible |
+| Prediction request | HTTP 200 |
+| Render health checks | Passing |
 
-| POST | `/predict` | Revenue prediction |
-
-| GET | `/docs` | Interactive Swagger documentation |
-
-
-
-\## Local Container Verification
-
-
-
-The following checks were completed successfully:
-
-
-
-\- Container started and remained running.
-
-\- Health endpoint returned `healthy`.
-
-\- Model loaded successfully.
-
-\- Metadata endpoint returned the expected model information.
-
-\- Prediction endpoint returned a prediction.
-
-\- Container listened on the configured port 8080.
-
-
-
-Example health response:
-
-
+### Verified Prediction Request
 
 ```json
-
 {
-
-&#x20; "status": "healthy",
-
-&#x20; "model\_loaded": true
-
+  "units": 5,
+  "unit_price": 100.0,
+  "discount_pct": 10.0,
+  "marketing_spend": 500.0,
+  "order_month": 12,
+  "order_quarter": 4,
+  "order_weekday": 1,
+  "order_year": 2026,
+  "region": "North",
+  "customer_segment": "Consumer",
+  "category": "Electronics",
+  "product": "Laptop"
 }
-
 ```
 
+### Verified Prediction Response
 
+```json
+{
+  "predicted_net_revenue": -227.32,
+  "model_name": "Gradient Boosting Regressor",
+  "currency_note": "Prediction uses the same monetary units as the training dataset."
+}
+```
 
-\## Automated Testing
+**Model observation:** The regression model can produce negative predictions because its output is not constrained to non-negative values. This is a limitation to consider in future model improvement.
 
+## Docker Configuration
 
+The Dockerfile uses the hosting platform's `PORT` environment variable, with port 8000 as the local fallback.
 
-Run:
+```dockerfile
+CMD ["sh", "-c", "uvicorn api.main:app --host 0.0.0.0 --port ${PORT:-8000}"]
+```
 
+## Local Testing
 
+Run the test suite:
 
 ```powershell
-
-python -m pytest ".\\Day23-Cloud-Deployment\\tests" -v
-
+python -m pytest ".\Day23-Cloud-Deployment\tests" -v
 ```
 
+Expected result:
 
+- 15 tests passed.
 
-Result: \*\*15 passed, 1 warning\*\*.
+## Key Skills Demonstrated
 
+- Machine learning model deployment
+- FastAPI development
+- REST API development
+- Docker containerization
+- Cloud deployment with Render
+- GitHub integration
+- API health monitoring
+- Model serving and inference
+- Automated testing
+- Production deployment verification
 
+## Project Outcome
 
-The warning concerns the Starlette/httpx test-client deprecation and did not cause test failures.
+Successfully built, containerized, deployed, and verified a machine learning prediction API on Render.
 
+The deployed service exposes a public prediction endpoint and interactive API documentation.
 
+---
 
-\## Project Verification Pipeline
-
-
-
-Run:
-
-
-
-```powershell
-
-python ".\\Day23-Cloud-Deployment\\day23\_main.py"
-
-```
-
-
-
-The pipeline verifies required project files and executes the API test suite.
-
-
-
-\## Render Cloud Deployment Configuration
-
-
-
-The project is prepared for deployment through Render using its Docker runtime.
-
-
-
-Recommended service configuration:
-
-
-
-\- Repository: `cybertraining07/Data-Skills-30-Day`
-
-\- Branch: `master`
-
-\- Root Directory: `Day23-Cloud-Deployment`
-
-\- Runtime: Docker
-
-\- Dockerfile Path: `Dockerfile`
-
-\- Health Check Path: `/health`
-
-
-
-Render supplies the `PORT` environment variable. The Dockerfile uses that value automatically.
-
-
-
-\*\*Deployment status:\*\* Local Docker deployment verified. Public Render deployment must be completed and its live URL tested before claiming that the service is cloud-hosted.
-
-
-
-\## Skills Demonstrated
-
-
-
-\- Machine learning model deployment
-
-\- REST API development
-
-\- Docker containerization
-
-\- Dynamic port configuration
-
-\- Cloud deployment preparation
-
-\- API health monitoring
-
-\- Automated testing
-
-\- Deployment documentation
-
-
-
+**Project:** Data Skills — 30-Day Practical Training  
+**Day:** 23 of 30  
+**Developer:** cybertraining07
