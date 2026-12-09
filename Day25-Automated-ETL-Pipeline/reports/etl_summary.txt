@@ -1,0 +1,19 @@
+DAY 25 — AUTOMATED ETL PIPELINE REPORT
+=======================================================
+
+PIPELINE EXECUTION
+-------------------------------------------------------
+Extracted records: 20
+Processed records: 20
+Rejected records: 0
+Total revenue: 9,585.00
+
+OUTPUT FILES
+-------------------------------------------------------
+Processed CSV: C:\Users\owowo\ML-Research\Data-Skills-30-Day\Day25-Automated-ETL-Pipeline\data\processed\processed_sales.csv
+SQLite database: C:\Users\owowo\ML-Research\Data-Skills-30-Day\Day25-Automated-ETL-Pipeline\database\retail_sales.db
+Execution log: C:\Users\owowo\ML-Research\Data-Skills-30-Day\Day25-Automated-ETL-Pipeline\logs\etl_pipeline.log
+
+STATUS
+-------------------------------------------------------
+ETL pipeline completed successfully.

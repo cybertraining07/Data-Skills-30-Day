@@ -1,0 +1,6 @@
+2026-12-08 19:15:37,661 | INFO | ETL pipeline started
+2026-12-08 19:15:37,665 | INFO | Extracted 20 records
+2026-12-08 19:15:37,682 | INFO | Transformed dataset to 20 valid records
+2026-12-08 19:15:37,739 | INFO | Loaded 20 records into CSV and SQLite
+2026-12-08 19:15:37,744 | INFO | ETL summary report generated
+2026-12-08 19:15:37,744 | INFO | ETL pipeline completed successfully

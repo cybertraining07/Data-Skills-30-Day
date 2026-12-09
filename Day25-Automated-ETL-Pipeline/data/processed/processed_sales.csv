@@ -1,0 +1,21 @@
+transaction_id,customer_id,product,category,quantity,unit_price,transaction_date,region,total_revenue
+T001,C101,Laptop,Electronics,2,850,2026-01-05,Ontario,1700
+T002,C102,Office Chair,Furniture,1,220,2026-01-06,Quebec,220
+T003,C103,Monitor,Electronics,3,180,2026-01-07,Ontario,540
+T004,C104,Desk,Furniture,2,350,2026-01-08,Alberta,700
+T005,C105,Keyboard,Accessories,5,45,2026-01-09,Ontario,225
+T006,C106,Mouse,Accessories,4,25,2026-01-10,British Columbia,100
+T007,C107,Printer,Electronics,1,275,2026-01-11,Quebec,275
+T008,C108,Bookshelf,Furniture,2,190,2026-01-12,Ontario,380
+T009,C109,Headphones,Accessories,3,75,2026-01-13,Alberta,225
+T010,C110,Tablet,Electronics,2,420,2026-01-14,Ontario,840
+T011,C111,Standing Desk,Furniture,1,480,2026-01-15,British Columbia,480
+T012,C112,Webcam,Accessories,6,55,2026-01-16,Quebec,330
+T013,C113,Laptop,Electronics,1,850,2026-01-17,Ontario,850
+T014,C114,Office Chair,Furniture,3,220,2026-01-18,Alberta,660
+T015,C115,Monitor,Electronics,2,180,2026-01-19,British Columbia,360
+T016,C116,Keyboard,Accessories,4,45,2026-01-20,Ontario,180
+T017,C117,Printer,Electronics,2,275,2026-01-21,Quebec,550
+T018,C118,Desk,Furniture,1,350,2026-01-22,Ontario,350
+T019,C119,Mouse,Accessories,8,25,2026-01-23,Alberta,200
+T020,C120,Tablet,Electronics,1,420,2026-01-24,British Columbia,420
