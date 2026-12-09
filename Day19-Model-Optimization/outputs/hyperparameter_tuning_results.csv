@@ -1,0 +1,3 @@
+search,model,best_cv_rmse,best_parameters,test_rmse,test_mae,test_r2
+RandomizedSearchCV,Optimized Random Forest,368.8023423894313,"{'model__bootstrap': True, 'model__max_depth': 15, 'model__max_features': 1.0, 'model__min_samples_leaf': 2, 'model__min_samples_split': 4, 'model__n_estimators': 207}",307.131732812884,113.99343389662381,0.9431931118027482
+GridSearchCV,Optimized Extra Trees,375.54387342777426,"{'model__max_depth': 20, 'model__min_samples_leaf': 2, 'model__n_estimators': 250}",345.5668721190611,120.57320003300087,0.9280856062070741

@@ -1,0 +1,61 @@
+{
+    "dataset_rows": 5000,
+    "training_rows": 4000,
+    "testing_rows": 1000,
+    "target": "net_revenue",
+    "cross_validation_folds": 3,
+    "random_forest_search": {
+        "method": "RandomizedSearchCV",
+        "iterations": 12,
+        "best_parameters": {
+            "model__bootstrap": true,
+            "model__max_depth": 15,
+            "model__max_features": 1.0,
+            "model__min_samples_leaf": 2,
+            "model__min_samples_split": 4,
+            "model__n_estimators": 207
+        },
+        "best_cv_rmse": 368.8023423894313
+    },
+    "extra_trees_search": {
+        "method": "GridSearchCV",
+        "best_parameters": {
+            "model__max_depth": 20,
+            "model__min_samples_leaf": 2,
+            "model__n_estimators": 250
+        },
+        "best_cv_rmse": 375.54387342777426
+    },
+    "best_optimized_model": "Optimized Random Forest",
+    "optimized_models": [
+        {
+            "search": "RandomizedSearchCV",
+            "model": "Optimized Random Forest",
+            "best_cv_rmse": 368.8023423894313,
+            "best_parameters": {
+                "model__bootstrap": true,
+                "model__max_depth": 15,
+                "model__max_features": 1.0,
+                "model__min_samples_leaf": 2,
+                "model__min_samples_split": 4,
+                "model__n_estimators": 207
+            },
+            "test_rmse": 307.131732812884,
+            "test_mae": 113.99343389662381,
+            "test_r2": 0.9431931118027482
+        },
+        {
+            "search": "GridSearchCV",
+            "model": "Optimized Extra Trees",
+            "best_cv_rmse": 375.54387342777426,
+            "best_parameters": {
+                "model__max_depth": 20,
+                "model__min_samples_leaf": 2,
+                "model__n_estimators": 250
+            },
+            "test_rmse": 345.5668721190611,
+            "test_mae": 120.57320003300087,
+            "test_r2": 0.9280856062070741
+        }
+    ]
+}

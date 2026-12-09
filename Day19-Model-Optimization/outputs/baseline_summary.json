@@ -1,0 +1,40 @@
+{
+    "dataset_rows": 5000,
+    "feature_count": 12,
+    "target": "net_revenue",
+    "train_size": 4000,
+    "test_size": 1000,
+    "best_baseline_model": "Random Forest",
+    "results": [
+        {
+            "model": "Ridge Regression",
+            "cv_rmse_mean": 733.9779783420147,
+            "cv_rmse_std": 48.242933480391414,
+            "cv_mae_mean": 468.69917933825025,
+            "cv_r2_mean": 0.7205618040387524,
+            "test_rmse": 664.2264172433888,
+            "test_mae": 449.28674232633705,
+            "test_r2": 0.7343046779480783
+        },
+        {
+            "model": "Random Forest",
+            "cv_rmse_mean": 373.50182193223793,
+            "cv_rmse_std": 20.480809556537785,
+            "cv_mae_mean": 137.20134066666668,
+            "cv_r2_mean": 0.9274772148271475,
+            "test_rmse": 308.2497617970351,
+            "test_mae": 116.18964886666666,
+            "test_r2": 0.9427787791938366
+        },
+        {
+            "model": "Extra Trees",
+            "cv_rmse_mean": 373.3578387280563,
+            "cv_rmse_std": 11.55935008181021,
+            "cv_mae_mean": 137.71857313333334,
+            "cv_r2_mean": 0.9270955356661043,
+            "test_rmse": 343.52076197375067,
+            "test_mae": 127.44810399999996,
+            "test_r2": 0.9289346988639533
+        }
+    ]
+}
