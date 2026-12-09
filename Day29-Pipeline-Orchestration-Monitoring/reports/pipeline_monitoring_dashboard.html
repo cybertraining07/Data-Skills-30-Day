@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Day 29 Pipeline Monitoring Dashboard</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+    color: #1f2937;
+    margin: 0;
+    padding: 30px;
+}
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+h1 { color: #111827; }
+.subtitle { color: #6b7280; }
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 16px;
+    margin: 25px 0;
+}
+.card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+.card h3 {
+    font-size: 14px;
+    color: #6b7280;
+    margin-top: 0;
+}
+.value {
+    font-size: 26px;
+    font-weight: bold;
+}
+.success { color: #15803d; }
+.failure { color: #dc2626; }
+section {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    margin-top: 20px;
+    overflow-x: auto;
+}
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+.history-table th, .history-table td {
+    padding: 12px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+}
+.history-table th {
+    background: #f9fafb;
+}
+footer {
+    margin-top: 25px;
+    color: #6b7280;
+    font-size: 12px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Pipeline Monitoring Dashboard</h1>
+<p class="subtitle">Day 29 — Data Pipeline Orchestration and Monitoring</p>
+
+<div class="metrics">
+
+<div class="card">
+<h3>Total Pipeline Runs</h3>
+<div class="value">2</div>
+</div>
+
+<div class="card">
+<h3>Successful Runs</h3>
+<div class="value success">2</div>
+</div>
+
+<div class="card">
+<h3>Failed Runs</h3>
+<div class="value failure">0</div>
+</div>
+
+<div class="card">
+<h3>Success Rate</h3>
+<div class="value">100.0%</div>
+</div>
+
+<div class="card">
+<h3>Average Execution Time</h3>
+<div class="value">0.0602s</div>
+</div>
+
+<div class="card">
+<h3>Latest Pipeline Status</h3>
+<div class="value">SUCCESS</div>
+</div>
+
+</div>
+
+<section>
+<h2>Business Performance</h2>
+<p>Total recorded revenue across runs: <strong>$21,240.00</strong></p>
+<p>Total recorded profit across runs: <strong>$7,922.00</strong></p>
+<p>Latest run revenue: <strong>$10,620.00</strong></p>
+<p>Latest run profit: <strong>$3,961.00</strong></p>
+</section>
+
+<section>
+<h2>Pipeline Execution History</h2>
+<table class="dataframe history-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>run_started</th>
+      <th>status</th>
+      <th>extracted_records</th>
+      <th>cleaned_records</th>
+      <th>rejected_records</th>
+      <th>total_revenue</th>
+      <th>total_profit</th>
+      <th>duration_seconds</th>
+      <th>error</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2026-12-08T20:16:13</td>
+      <td>SUCCESS</td>
+      <td>20</td>
+      <td>20</td>
+      <td>0</td>
+      <td>10,620.00</td>
+      <td>3,961.00</td>
+      <td>0.05</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>2026-12-08T20:17:28</td>
+      <td>SUCCESS</td>
+      <td>20</td>
+      <td>20</td>
+      <td>0</td>
+      <td>10,620.00</td>
+      <td>3,961.00</td>
+      <td>0.07</td>
+      <td>NaN</td>
+    </tr>
+  </tbody>
+</table>
+</section>
+
+<footer>
+Generated from the pipeline execution history CSV.
+This dashboard reflects recorded executions, not live pipeline activity.
+</footer>
+
+</div>
+</body>
+</html>

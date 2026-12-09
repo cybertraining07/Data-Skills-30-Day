@@ -1,0 +1,3 @@
+run_started,status,extracted_records,cleaned_records,rejected_records,total_revenue,total_profit,duration_seconds,error
+2026-12-08T20:16:13,SUCCESS,20,20,0,10620.0,3961.0,0.0503,
+2026-12-08T20:17:28,SUCCESS,20,20,0,10620.0,3961.0,0.0701,

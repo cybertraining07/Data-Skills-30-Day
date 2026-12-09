@@ -1,0 +1,1 @@
+record_id,customer_id,product,category,quantity,unit_price,cost_per_unit,order_date,region,rejection_reason

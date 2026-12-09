@@ -1,0 +1,21 @@
+record_id,customer_id,product,category,quantity,unit_price,cost_per_unit,order_date,region
+P001,C101,Laptop,Electronics,2,1200,850,2026-01-05,North
+P002,C102,Mouse,Accessories,5,25,10,2026-01-06,South
+P003,C103,Keyboard,Accessories,3,75,30,2026-01-07,East
+P004,C104,Monitor,Electronics,2,350,220,2026-01-08,West
+P005,C105,Desk,Furniture,1,450,280,2026-01-09,North
+P006,C106,Chair,Furniture,4,180,100,2026-01-10,South
+P007,C107,Tablet,Electronics,2,500,350,2026-01-11,East
+P008,C108,Headphones,Accessories,3,90,40,2026-01-12,West
+P009,C109,Printer,Electronics,1,275,190,2026-01-13,North
+P010,C110,Webcam,Accessories,4,60,25,2026-01-14,South
+P011,C111,Bookshelf,Furniture,2,220,130,2026-01-15,East
+P012,C112,Smartphone,Electronics,1,900,650,2026-01-16,West
+P013,C113,USB Hub,Accessories,6,35,12,2026-01-17,North
+P014,C114,Office Desk,Furniture,1,520,330,2026-01-18,South
+P015,C115,Router,Electronics,2,150,85,2026-01-19,East
+P016,C116,Microphone,Accessories,2,110,55,2026-01-20,West
+P017,C117,Sofa,Furniture,1,850,600,2026-01-21,North
+P018,C118,External Drive,Electronics,3,130,75,2026-01-22,South
+P019,C119,Desk Lamp,Furniture,5,45,20,2026-01-23,East
+P020,C120,Power Bank,Accessories,4,40,18,2026-01-24,West

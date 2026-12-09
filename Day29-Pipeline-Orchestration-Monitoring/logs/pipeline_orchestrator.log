@@ -1,0 +1,16 @@
+2026-12-08 20:16:13,920 - INFO - PIPELINE EXECUTION STARTED.
+2026-12-08 20:16:13,920 - INFO - Starting extraction.
+2026-12-08 20:16:13,924 - INFO - Extracted 20 records.
+2026-12-08 20:16:13,924 - INFO - Starting transformation.
+2026-12-08 20:16:13,930 - INFO - Transformation completed. Cleaned: 20; rejected: 0.
+2026-12-08 20:16:13,931 - INFO - Starting data loading.
+2026-12-08 20:16:13,970 - INFO - Database and CSV files updated successfully.
+2026-12-08 20:16:13,970 - INFO - PIPELINE EXECUTION COMPLETED SUCCESSFULLY.
+2026-12-08 20:17:28,476 - INFO - PIPELINE EXECUTION STARTED.
+2026-12-08 20:17:28,478 - INFO - Starting extraction.
+2026-12-08 20:17:28,482 - INFO - Extracted 20 records.
+2026-12-08 20:17:28,482 - INFO - Starting transformation.
+2026-12-08 20:17:28,489 - INFO - Transformation completed. Cleaned: 20; rejected: 0.
+2026-12-08 20:17:28,490 - INFO - Starting data loading.
+2026-12-08 20:17:28,546 - INFO - Database and CSV files updated successfully.
+2026-12-08 20:17:28,546 - INFO - PIPELINE EXECUTION COMPLETED SUCCESSFULLY.
