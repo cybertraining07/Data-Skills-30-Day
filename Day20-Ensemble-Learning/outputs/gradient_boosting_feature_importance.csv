@@ -1,0 +1,16 @@
+feature,importance
+numeric__units,0.560372527646913
+numeric__unit_price,0.4300041108805376
+numeric__discount_pct,0.0046745092343337515
+categorical__region_South,0.0013486948162113373
+numeric__marketing_spend,0.001060744544866149
+categorical__category_Furniture,0.0005790122949895359
+categorical__region_West,0.000492155094398125
+categorical__region_North,0.00026936865486817935
+categorical__product_Monitor,0.00020757728112654036
+categorical__customer_segment_Corporate,0.00015595634586303557
+categorical__category_Office Supplies,0.00014607732968074943
+numeric__order_weekday,0.0001267222562652075
+numeric__order_month,9.745882224222685e-05
+categorical__product_Desk,6.908601580605656e-05
+categorical__product_Tablet,6.816906157249865e-05

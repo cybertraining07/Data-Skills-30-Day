@@ -4,3 +4,5 @@ __pycache__/
 .venv/
 venv/
 .env
+# Day 20 - Oversized ensemble model collection
+Day20-Ensemble-Learning/outputs/all_ensemble_models.joblib

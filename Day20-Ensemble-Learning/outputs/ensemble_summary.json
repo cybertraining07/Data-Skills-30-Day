@@ -1,0 +1,14 @@
+{
+    "project": "Day 20 - Ensemble Learning",
+    "target": "net_revenue",
+    "dataset_rows": 5000,
+    "feature_count": 12,
+    "training_records": 4000,
+    "testing_records": 1000,
+    "cross_validation_folds": 5,
+    "best_model": "Gradient Boosting",
+    "best_test_rmse": 301.96837554043,
+    "best_test_mae": 123.83666559945821,
+    "best_test_r2": 0.9450870790883816,
+    "models_evaluated": 8
+}
