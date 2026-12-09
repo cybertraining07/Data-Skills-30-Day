@@ -1,0 +1,39 @@
+{
+    "dataset": {
+        "records": 5000,
+        "columns": 17,
+        "missing_values": 0
+    },
+    "business_metrics": {
+        "gross_revenue": 6394447.46,
+        "net_revenue": 5591357.85,
+        "total_profit": 1385139.4,
+        "average_profit_per_order": 277.02788,
+        "return_count": 223,
+        "return_rate_percent": 4.46
+    },
+    "profit_confidence_interval": {
+        "mean": 277.02788,
+        "lower_95": 264.06919415318845,
+        "upper_95": 289.9865658468115
+    },
+    "profit_outliers": {
+        "method": "Interquartile Range (IQR)",
+        "q1": 63.205,
+        "q3": 454.78000000000003,
+        "iqr": 391.57500000000005,
+        "lower_bound": -524.1575,
+        "upper_bound": 1042.1425000000002,
+        "outlier_count": 285,
+        "outlier_percentage": 5.7
+    },
+    "hypothesis_test_count": 4,
+    "significant_hypothesis_tests": 2,
+    "correlation_pairs": 21,
+    "descriptive_variables": 8,
+    "business_summary_groups": [
+        "region",
+        "customer_segment",
+        "category"
+    ]
+}

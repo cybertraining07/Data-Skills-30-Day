@@ -1,0 +1,5 @@
+test,method,statistic,p_value,significant_at_0_05,interpretation
+Delivery time vs satisfaction,Pearson correlation,-0.38204855506966195,1.708246375847175e-173,True,Evidence of a linear relationship.
+Profit across customer segments,One-way ANOVA,0.3871448774489036,0.6790130811317825,False,No statistically significant mean difference detected.
+Returns vs region,Chi-square test of independence,4.074770138027684,0.25350267362742335,False,No statistically significant regional association detected.
+High vs low discount profit,Welch independent samples t-test,-10.25559482072091,7.85046800438208e-24,True,Evidence of a difference in average profit.
